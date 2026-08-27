@@ -1,13 +1,11 @@
-part of 'image_process_bloc.dart';
+// part of 'image_process_bloc.dart';
 
-@freezed
-abstract class ImageProcessState with _$ImageProcessState {
-  const factory ImageProcessState({
-    required bool enableBrightness,
-    required double brightness,
-  }) = _ImageProcessScreenState;
+// @freezed
+// sealed class ImageProcessState with _$ImageProcessState {
+//   const factory ImageProcessState.processing({
+//     required bool enableBrightness,
+//     required double brightness,
+//   }) = _Processing;
 
-  factory ImageProcessState.initial() {
-    return ImageProcessState(enableBrightness: false, brightness: 1.0);
-  }
-}
+//   factory ImageProcessState.idle() = _Idle;
+// }
